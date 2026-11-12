@@ -8,7 +8,7 @@ hl.config({
             wallpaper = 2,
             blur = true,
             shadow = {
-                enabled = false,
+                enabled = true,
                 range = 2,
                 render_power = 0,
                 -- color = 0xee1a1a1a,

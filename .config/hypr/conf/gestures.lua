@@ -27,6 +27,7 @@ hl.gesture({
 hl.gesture({
   fingers = 4,
   direction = "left",
+
   action = function()
     hl.dispatch(hl.dsp.layout("consume_or_expel prev"))
   end,

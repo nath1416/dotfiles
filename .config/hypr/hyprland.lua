@@ -30,6 +30,8 @@ hl.config({
         close_special_on_empty = true,
         on_focus_under_fullscreen = 2,
         lockdead_screen_delay = 2000,
+        bell_sound = "none",
+        background_color="0xFF0000"
     },
     gestures = {
         workspace_swipe_invert = false,

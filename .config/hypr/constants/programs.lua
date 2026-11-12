@@ -7,10 +7,9 @@ local terminal    = launcher .. "kitty"
 local fileManager = launcher .. "nautilus -w"
 local browser     = launcher .. "firefox"
 
-local music       = launcher .. 'chromium --password-store=basic --app="https://music.apple.com"'
+local music       = launcher .. "chromium --password-store=basic --app=https://music.apple.com"
 
 local mainMod     = "SUPER"
-
 
 local programs = {
     mainMod = mainMod,
