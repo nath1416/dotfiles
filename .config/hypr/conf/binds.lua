@@ -1,11 +1,12 @@
 local mainMod = CONSTANTS.programs.mainMod
 local programs = CONSTANTS.programs
-local scriptPath = CONSTANTS.scriptPath
+local scripts = CONSTANTS.scripts
 
--- Mouse
+
 hl.config({
     binds = {
         drag_threshold = 10,
+        movefocus_cycles_fullscreen = true
     }
 })
 
@@ -24,8 +25,7 @@ local cycleWorkspace = function()
 
     if active == nil or
         active.has_fullscreen or
-        not active.visible
-    then
+        not active.visible then
         return
     end
 
@@ -59,7 +59,6 @@ local reload_hyprland_wayabr = function()
     hl.dispatch(hl.dsp.reload_config())
 end
 
-
 -- Keybinds Universal
 
 hl.bind(mainMod .. " + Q", hl.dsp.window.close(), { submap_universal = true })
@@ -69,7 +68,7 @@ hl.bind(mainMod .. " + B", hl.dsp.exec_cmd(programs.browser), { submap_universal
 hl.bind(mainMod .. " + SHIFT + B", hl.dsp.exec_cmd(programs.browser .. " --private-window"), { submap_universal = true })
 hl.bind(mainMod .. " + SPACE", kill_or_start(programs.menuName, programs.menu), { submap_universal = true })
 
-hl.bind(mainMod .. " + U", hl.dsp.exec_cmd(scriptPath .. "wallpaperSwitcher.sh -n set-random"),
+hl.bind(mainMod .. " + U", hl.dsp.exec_cmd(scripts.wallpaperSwitcher .. "-n set-random"),
     { submap_universal = true })
 hl.bind(mainMod .. " + M", hl.dsp.exec_cmd("hyprlock"), { submap_universal = true })
 
@@ -78,8 +77,8 @@ hl.bind(mainMod .. " + J", hl.dsp.focus({ workspace = "+1" }), { submap_universa
 hl.bind(mainMod .. " + SHIFT + K", hl.dsp.window.move({ workspace = "-1" }), { submap_universal = true })
 hl.bind(mainMod .. " + SHIFT + J", hl.dsp.window.move({ workspace = "+1" }), { submap_universal = true })
 
-hl.bind("print", hl.dsp.exec_cmd(scriptPath .. "screenshot.sh -s"), { submap_universal = true })
-hl.bind("SHIFT + print", hl.dsp.exec_cmd(scriptPath .. "screenshot.sh -f"), { submap_universal = true })
+hl.bind("print", hl.dsp.exec_cmd(scripts.screenshot .. "-s"), { submap_universal = true })
+hl.bind("SHIFT + print", hl.dsp.exec_cmd(scripts.screenshot .. "-f"), { submap_universal = true })
 
 
 -- Keybinds Default submap
@@ -123,27 +122,27 @@ hl.bind(mainMod .. " + SHIFT + comma", hl.dsp.layout("consume_or_expel prev"), {
 -- Bash Scripts
 
 hl.bind("XF86MonBrightnessUp",
-    hl.dsp.exec_cmd(scriptPath .. "brightness.sh increase"),
+    hl.dsp.exec_cmd(scripts.scriptBrightness .. "increase"),
     { locked = true, submap_universal = true, repeating = true }
 )
 hl.bind("XF86MonBrightnessDown",
-    hl.dsp.exec_cmd(scriptPath .. "brightness.sh decrease"),
+    hl.dsp.exec_cmd(scripts.scriptBrightness .. "decrease"),
     { locked = true, submap_universal = true, repeating = true }
 )
 hl.bind("XF86AudioRaiseVolume",
-    hl.dsp.exec_cmd(scriptPath .. "volumeControl.sh change 5%+"),
+    hl.dsp.exec_cmd(scripts.volumeControl .. "change 5%+"),
     { locked = true, submap_universal = true, repeating = true }
 )
 hl.bind("XF86AudioLowerVolume",
-    hl.dsp.exec_cmd(scriptPath .. "volumeControl.sh change 5%-"),
+    hl.dsp.exec_cmd(scripts.volumeControl .. "change 5%-"),
     { locked = true, submap_universal = true, repeating = true }
 )
 hl.bind("XF86AudioMute",
-    hl.dsp.exec_cmd(scriptPath .. "volumeControl.sh muteSpeaker"),
+    hl.dsp.exec_cmd(scripts.volumeControl .. "muteSpeaker"),
     { locked = true, submap_universal = true }
 )
 hl.bind("XF86AudioMicMute",
-    hl.dsp.exec_cmd(scriptPath .. "volumeControl.sh muteMic"),
+    hl.dsp.exec_cmd(scripts.volumeControl .. "muteMic"),
     { locked = true, submap_universal = true }
 )
 
@@ -152,16 +151,16 @@ hl.bind("XF86AudioMicMute",
 -- Media for external keyboard
 
 hl.bind("XF86AudioPlay",
-    hl.dsp.exec_cmd(scriptPath .. "mediaPlayer.sh play-pause"),
+    hl.dsp.exec_cmd(scripts.mediaPlayer .. "play-pause"),
     { locked = true, submap_universal = true }
 )
 
 hl.bind("XF86AudioNext",
-    hl.dsp.exec_cmd(scriptPath .. "mediaPlayer.sh next"),
+    hl.dsp.exec_cmd(scripts.mediaPlayer .. "next"),
     { locked = true, submap_universal = true }
 )
 hl.bind("XF86AudioPrev",
-    hl.dsp.exec_cmd(scriptPath .. "mediaPlayer.sh previous"),
+    hl.dsp.exec_cmd(scripts.mediaPlayer .. "previous"),
     { locked = true, submap_universal = true }
 )
 
@@ -169,15 +168,15 @@ hl.bind("XF86AudioPrev",
 -- Media for laptop keyboard
 
 hl.bind("XF86PickupPhone",
-    hl.dsp.exec_cmd(scriptPath .. "mediaPlayer.sh play-pause"),
+    hl.dsp.exec_cmd(scripts.mediaPlayer .. "play-pause"),
     { locked = true, submap_universal = true }
 )
 hl.bind("XF86HangupPhone",
-    hl.dsp.exec_cmd(scriptPath .. "mediaPlayer.sh next"),
+    hl.dsp.exec_cmd(scripts.mediaPlayer .. "next"),
     { locked = true, submap_universal = true }
 )
 hl.bind("XF86NotificationCenter",
-    hl.dsp.exec_cmd(scriptPath .. "mediaPlayer.sh previous"),
+    hl.dsp.exec_cmd(scripts.mediaPlayer .. "previous"),
     { locked = true, submap_universal = true }
 )
 

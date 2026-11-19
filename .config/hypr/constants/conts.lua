@@ -4,23 +4,26 @@ local workspace               = require("constants.workspace")
 
 local scriptPath              = os.getenv("HOME") .. "/.config/hypr/script/"
 
-local scriptScreenshot        = scriptPath .. "screenshot.sh"
-local scriptWallpaperSwitcher = scriptPath .. "wallpaperSwitcher.sh"
-local scriptBrightness        = scriptPath .. "brightness.sh"
-local scriptVolumeControl     = scriptPath .. "volumeControl.sh"
+local scriptScreenshot        = scriptPath .. "screenshot.sh "
+local scriptWallpaperSwitcher = scriptPath .. "wallpaperSwitcher.sh "
+local scriptBrightness        = scriptPath .. "brightness.sh "
+local scriptVolumeControl     = scriptPath .. "volumeControl.sh "
 local scriptMediaPlayer       = scriptPath .. "mediaPlayer.sh "
 
+local scripts                 = {
+    screenshot        = scriptScreenshot,
+    wallpaperSwitcher = scriptWallpaperSwitcher,
+    scriptBrightness  = scriptBrightness,
+    volumeControl     = scriptVolumeControl,
+    mediaPlayer       = scriptMediaPlayer,
+}
+
 local constants               = {
-    scriptPath              = scriptPath,
-    colors                  = colorsTable.colors,
-    colorsHex               = colorsTable.colorsHex,
-    programs                = programs,
-    workspace               = workspace,
-    scriptScreenshot        = scriptScreenshot,
-    scriptWallpaperSwitcher = scriptWallpaperSwitcher,
-    scriptBrightness        = scriptBrightness,
-    scriptVolumeControl     = scriptVolumeControl,
-    scriptMediaPlayer       = scriptMediaPlayer,
+    scripts   = scripts,
+    colors    = colorsTable.colors,
+    colorsHex = colorsTable.colorsHex,
+    programs  = programs,
+    workspace = workspace,
 }
 
 return constants
