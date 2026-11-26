@@ -12,6 +12,10 @@ output_path = '~/.config/waybar/colors.css'
 input_path = '~/.config/matugen/hyprland/colors.lua'
 output_path = '~/.config/hypr/constants/colors.lua'
 
+[templates.hyprtoolkit]
+input_path = '~/.config/matugen/hyprland/hyprtoolkit.conf'
+output_path = '~/.config/hypr/hyprtoolkit.conf'
+
 [templates.hyprlock]
 input_path = '~/.config/matugen/hyprlock/hyprlock.conf'
 output_path = '~/.config/hypr/hyprlock.conf'
@@ -22,5 +26,5 @@ output_path = '~/.config/swaync/colors.css'
 post_hook = "swaync-client -rs"
 
 [templates.wofi]
-input_path = '~/.config/matugen/wofi/style.css'
-output_path = '~/.config/wofi/style.css'
+input_path = '~/.config/matugen/fuzzel/colors.ini'
+output_path = '~/.config/fuzzel/colors.ini'
