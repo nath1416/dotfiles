@@ -1,8 +1,8 @@
 local launcher    = "/usr/bin/app2unit "
 
-local menuName    = "hyprlauncher -t"
+local menuName    = "fuzzel "
 
-local menu        = launcher .. menuName
+local menu        = menuName .. "--launch-prefix='app2unit --fuzzel-compat --'"
 local terminal    = launcher .. "kitty"
 local fileManager = launcher .. "nautilus -w"
 local browser     = launcher .. "firefox"
@@ -11,8 +11,8 @@ local music       = launcher .. "chromium --password-store=basic --app=https://m
 
 local mainMod     = "SUPER"
 
-local programs = {
-    mainMod = mainMod,
+local programs    = {
+    mainMod     = mainMod,
     terminal    = terminal,
     fileManager = fileManager,
     browser     = browser,

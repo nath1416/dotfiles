@@ -6,7 +6,8 @@ local scripts = CONSTANTS.scripts
 hl.config({
     binds = {
         drag_threshold = 10,
-        movefocus_cycles_fullscreen = true
+        movefocus_cycles_fullscreen = true,
+        drag_center_window = false,
     }
 })
 
