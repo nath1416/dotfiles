@@ -9,6 +9,7 @@ local scriptWallpaperSwitcher = scriptPath .. "wallpaperSwitcher.sh "
 local scriptBrightness        = scriptPath .. "brightness.sh "
 local scriptVolumeControl     = scriptPath .. "volumeControl.sh "
 local scriptMediaPlayer       = scriptPath .. "mediaPlayer.sh "
+local fuzzelWindows           = scriptPath .. "fuzzel-select.sh "
 
 local scripts                 = {
     screenshot        = scriptScreenshot,
@@ -16,6 +17,7 @@ local scripts                 = {
     scriptBrightness  = scriptBrightness,
     volumeControl     = scriptVolumeControl,
     mediaPlayer       = scriptMediaPlayer,
+    fuzzelWindows     = fuzzelWindows,
 }
 
 local constants               = {

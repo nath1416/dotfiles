@@ -25,6 +25,6 @@ input_path = '~/.config/matugen/swaync/colors.css'
 output_path = '~/.config/swaync/colors.css'
 post_hook = "swaync-client -rs"
 
-[templates.wofi]
+[templates.fuzzel]
 input_path = '~/.config/matugen/fuzzel/colors.ini'
 output_path = '~/.config/fuzzel/colors.ini'

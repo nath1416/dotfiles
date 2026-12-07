@@ -4,7 +4,7 @@ set -e
 
 chooseFileName() {
     local name
-    name=$(wofi --color ~/.cache/hellwal/wofi.colors -c "$HOME/.config/wofi/custom/screenshot.config" --show dmenu)
+    name=$(fuzzel  --dmenu --lines 0 --placeholder "Name of the screenshot")
     if [[ "$name" == "" ]]; then
         exit
     fi
@@ -31,7 +31,7 @@ selectScreen() {
     local size
     local name
 
-    size=$(slurp -w 2)
+    size=$(slurp -w 2 -d)
     name=$(chooseFileName)
     sleep 1
     mkdir -p "$(xdg-user-dir PICTURES)/screenShots"
