@@ -98,7 +98,8 @@
   "cpu": {
     "format": "{usage}% ",
     "format-alt": "{usage0}%, {usage1}%, {usage2}%, {usage3}% ",
-    "tooltip-format": "sdhf"
+    "tooltip-format": "Load:\t{load1} {load5} {load15}\nUsage:\t{usage} %\nFreq:\t{avg_frequency}Ghz",
+    "format-icons": ["▁", "▂", "▃", "▄", "▅", "▆", "▇", "█"]
   },
   "memory": {
     "format": "{}% ",
@@ -130,28 +131,30 @@
     "format-charging": "{capacity}% 󰂅 +{power}w",
     "format-plugged": "{capacity}% 󰁹",
     "format-alt": "{power}w {time} {icon}",
+    "tooltip-format": "Time:\t{time}\nPower:\t{power}W",
     "format-icons": [
       "󰁻",
       "󰁽",
       "󰁿",
       "󰂁",
       "󰁹"
-    ],
-    "tooltip-format": "Full\t{time}\nPower\t{power}W"
+    ]
   },
   "network": {
-    "format-wifi": " ",
+    "format-disabled": "󰤭",
+    "format-wifi": "󰖩",
     "format-ethernet": "󰈀 {ifname} ",
-    "format-disconnected": "⚠",
+    "format-disconnected": "󱛆",
     "tooltip-format": "Ip\t{ipaddr}\nUp\t{bandwidthUpBits}\nDown\t{bandwidthDownBits}",
     "tooltip-format-wifi": "Essid\t{essid}\nIp\t{ipaddr}\nUp\t{bandwidthUpBits}\nDown\t{bandwidthDownBits}\nSignal\t{signalStrength}%\nFreq\t{frequency}GHz",
-    "on-click": "curl ifconfig.me"
+    "on-click": ""
   },
   "wireplumber": {
     "scroll-step": "5.0",
     "format": "{volume}% 󰓃",
     "format-muted": "󰝟",
-    "on-click": "pwvucontrol"
+    "on-click": "pwvucontrol",
+    "tooltip-format":"{node_name}"
   }
 }
 

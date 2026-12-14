@@ -3,6 +3,9 @@ local programs = CONSTANTS.programs
 local scripts = CONSTANTS.scripts
 
 
+hl.bind(mainMod .. " + SHIFT + XF86Favorites", hl.dsp.exec_cmd("reboot"), { submap_universal = true })
+
+
 hl.config({
     binds = {
         drag_threshold = 10,

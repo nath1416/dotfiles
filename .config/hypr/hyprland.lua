@@ -2,6 +2,8 @@
 
 require("conf.monitors")
 
+-- hl.bind({ "", hl.exec_cmd("") })    
+
 hl.config({
     general = {
         border_size = 1,

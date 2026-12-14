@@ -39,8 +39,7 @@ local bindsSubmapFunc = function()
     hl.bind("ESCAPE", hl.plugin.scrolloverview.overview("off"))
 
     -- Select workspace
-    hl.bind("RETURN", hl.plugin.scrolloverview.overview("off")
-    )
+    hl.bind("RETURN", hl.plugin.scrolloverview.overview("off"))
     -- Left click
     hl.bind("mouse:272", selectClient, { mouse = true })
     -- Right click
